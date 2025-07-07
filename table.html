@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="stylesheet" href="styles/nav.css">
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+        th ,td{
+            border: 2px solid black;
+            padding: 10px 20px;
+        }
+        caption{
+            font-size: 50px;
+        }
+        tfoot{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+      <header>
+        <nav>
+            <ul>
+                <li><a href="banner.html">Home</a></li> 
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="auto.html">Auto</a></li>
+                             
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <table>
+            <caption>Friends list</caption>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Name</th>
+                    <th>Depertment</th>
+                    <th>Age</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Mehedi</td>
+                    <td>CST-5</td>
+                    <td>18</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Sabbir</td>
+                    <td>CST-5</td>
+                    <td>18</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Imran</td>
+                    <td>CST-5</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Rahat</td>
+                    <td>CST-5</td>
+                    <td>21</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total Friends: 4</td>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+</body>
+</html>

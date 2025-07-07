@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel info</title>
+    <link rel="stylesheet" href="styles/nav.css">
+    <style>
+        form #basic label{
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="banner.html">Home</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="auto.html">Auto</a></li> 
+                             
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Travelor Information</h2>
+            <form action="">
+                <fieldset id="basic">
+                    <legend>Basic Information</legend>
+
+                    <label for="name">Your Name</label>
+                    <input type="text" name="" id="name">
+
+                    <label for="email">Your Email</label>
+                    <input type="email" name="" id="email">
+
+                    <label for="number">Your Phone Number</label>
+                    <input type="text" name="" id="number">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Travel Spot</legend>
+
+                    <label for="jaflong">Jaflong</label>
+                    <input type="radio" name="Spot" id="jaflong">
+
+                    <label for="shadapathor">Shada-Pathor</label>
+                    <input type="radio" name="Spot" id="shadapathor">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Bus Type</legend>
+
+                    <label for="nonac">Non-AC</label>
+                    <input type="radio" name="bus" id="nonac">
+
+                    <label for="ac">AC</label>
+                    <input type="radio" name="bus" id="ac">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Review</legend>
+                    <textarea cols="10" name="" id=""></textarea>
+                </fieldset>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Clear">
+            </form>
+        </section>
+    </main>
+    <footer></footer>
+</body>
+</html>
